@@ -56,13 +56,15 @@ function App() {
                                         onClick={() => setActiveTab(item.id)}
                                         className={`
                       flex items-center space-x-2 px-4 py-2 rounded-lg text-sm font-medium transition-all duration-200
-                      ${isActive
-                                                ? 'bg-slate-100 text-primary shadow-sm'
-                                                : 'text-slate-500 hover:text-primary hover:bg-slate-50'
+                      ${item.id === 'waitlist'
+                                                ? 'bg-primary text-white hover:bg-primary/90 hover:shadow-lg hover:shadow-primary/30 ml-4'
+                                                : isActive
+                                                    ? 'bg-slate-100 text-primary shadow-sm'
+                                                    : 'text-slate-500 hover:text-primary hover:bg-slate-50'
                                             }
                     `}
                                     >
-                                        <Icon className={`w-4 h-4 ${isActive ? 'text-accent' : ''}`} />
+                                        <Icon className={`w-4 h-4 ${item.id === 'waitlist' ? 'text-white' : isActive ? 'text-accent' : ''}`} />
                                         <span>{item.label}</span>
                                     </button>
                                 );
@@ -116,6 +118,26 @@ function App() {
             {/* Main Content Area */}
             <main className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 animate-in fade-in slide-in-from-bottom-4 duration-500">
                 {renderContent()}
+
+                {activeTab !== 'waitlist' && (
+                    <div className="mt-20 mb-12 text-center space-y-6 border-t border-slate-100 pt-16">
+                        <div className="space-y-2">
+                            <h2 className="text-2xl font-bold text-slate-900">Launching Soon</h2>
+                            <p className="text-slate-500 max-w-md mx-auto">
+                                Be the first to know when we open fully to the public. Secure your spot today.
+                            </p>
+                        </div>
+                        <button
+                            onClick={() => {
+                                setActiveTab('waitlist');
+                                window.scrollTo({ top: 0, behavior: 'smooth' });
+                            }}
+                            className="btn-primary px-8 py-4 text-lg shadow-xl shadow-primary/20 hover:scale-105 transition-transform"
+                        >
+                            Join Waitlist
+                        </button>
+                    </div>
+                )}
             </main>
         </div>
     );

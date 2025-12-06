@@ -11,7 +11,7 @@ const companies = [
         target: 5000000,
         investors: 410,
         minInv: 1000,
-        image: 'https://images.unsplash.com/photo-1512453979798-5ea904f18431?auto=format&fit=crop&q=80&w=1000',
+        image: 'https://images.unsplash.com/photo-1518684079858-191c49182759?auto=format&fit=crop&q=80&w=1000',
         tags: ['FinTech', 'UAE'],
         location: 'Dubai, UAE',
         founder: 'Amira R.',

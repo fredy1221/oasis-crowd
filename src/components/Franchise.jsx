@@ -31,7 +31,7 @@ const franchises = [
         investment: '$50k - $80k',
         locations: 'GCC Wide',
         roi: '12-16 months',
-        image: 'https://images.unsplash.com/photo-1597872252165-482c124d8221?auto=format&fit=crop&q=80&w=1000',
+        image: 'https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&q=80&w=1000',
         logo: 'TF'
     },
     {
