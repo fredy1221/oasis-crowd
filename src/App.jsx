@@ -33,14 +33,17 @@ function App() {
                 <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                     <div className="flex justify-between items-center h-16">
                         {/* Logo */}
-                        <div className="flex items-center space-x-2">
+                        <button
+                            onClick={() => setActiveTab('invest')}
+                            className="flex items-center space-x-2 hover:opacity-80 transition-opacity"
+                        >
                             <div className="w-8 h-8 bg-gradient-to-tr from-primary to-slate-700 rounded-lg flex items-center justify-center text-white shadow-lg shadow-primary/20">
                                 <Wallet className="w-5 h-5" />
                             </div>
                             <span className="text-xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-primary to-slate-600">
                                 Oasis Crowd
                             </span>
-                        </div>
+                        </button>
 
                         {/* Desktop Navigation */}
                         <div className="hidden md:flex items-center space-x-1">
